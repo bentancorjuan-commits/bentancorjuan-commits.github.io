@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-11-21T16:30:00-03:00",
-  "fuente": "loteria.gub.uy / prensa (5 de Oro 18/11 + Quiniela Nocturna 20/11)",
+  "actualizado": "2026-12-03T22:50:00-03:00",
+  "fuente": "página Últimos resultados 5de-oro (2-dic) + resuloto quiniela (Nocturna 3-dic)",
   "items": [
     {
-      "titulo": "5 de Oro · 18/11",
-      "texto": "Hubo 1 acierto en Plata, 1 Revancha, Oro vacante. Números: 16 · 21 · 26 · 41 · 42 · Extra 19"
+      "titulo": "5 de Oro · 02/12",
+      "texto": "Último 5 de Oro del 02/12. Números: 11 · 26 · 31 · 38 · 44 · Extra: 47. Revancha: 04 · 05 · 16 · 30 · 40."
     },
     {
-      "titulo": "Quiniela · Nocturna 20/11",
-      "texto": "1º 373 · 2º 796 · 3º 083 · 4º 482 · 5º 713. Consultá el extracto oficial o abrí SuerteUY"
+      "titulo": "Quiniela · Nocturna · 03/12",
+      "texto": "1.er premio: 603."
     }
   ]
 }
